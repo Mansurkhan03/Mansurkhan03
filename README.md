@@ -1,55 +1,33 @@
-# Hi, I'm Mansurkhan 👋
+# Mansurkhan Eshpulatov
 
-**Full Stack Web Developer | PHP · Symfony · Vue.js**
+**Full-stack web developer** · Vue.js · PHP · Symfony
 
-I enjoy building web applications with clean interfaces, structured backend APIs, and maintainable code. My current focus is full-stack development, database design, and containerized development workflows.
+[Portfolio](https://mansurkhan-dev-portfolio.waxennectarine33.chatgpt.site/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/mansurkhan-eshpulatov-090820457) &nbsp; · &nbsp; [More projects on GitHub](https://github.com/Mansurkhan-03)
 
-## 🛠 Tech Stack
+I build web applications from the interface down to the database. I’m especially interested in how an action in one app, like placing an order, changes what someone sees in another.
+
+## Featured project · EcoBazar
+
+A grocery store with two Vue applications and a shared Symfony API. Shoppers choose products and place orders. Store staff manage inventory and handle fulfillment through a separate dashboard.
+
+| Explore the code | What to look for |
+| --- | --- |
+| [Storefront](https://github.com/Mansurkhan03/ecobazar-app) | Product variants, cart synchronization and wishlists |
+| [Commerce API](https://github.com/Mansurkhan03/ecobazar-api) | Checkout quotes, stock movements and payment records |
+| [Admin dashboard](https://github.com/Mansurkhan03/ecobazar-admin) | Staff permissions, shipment updates and refunds |
+
+**Try it locally** · The [sample store](https://github.com/Mansurkhan03/ecobazar-app#try-the-sample-store) runs without a backend. Add an item to the cart and refresh to see how the browser preserves it.
+
+## More projects
+
+- **[CRM](https://github.com/Mansurkhan-03/CRM-project)** — A workspace for managing client records, their associated companies and staff accounts. Built with Vue 3, Pinia and Symfony.
+- **[Library](https://github.com/Mansurkhan-03/Library)** — A digital catalog where readers browse by category, comment on books and revisit favorites. The [standalone Vue client](https://github.com/Mansurkhan-03/book-front) can connect to a configurable API host.
+
+## Tools I use
 
 | Area | Technologies |
 | --- | --- |
-| Frontend | Vue.js, JavaScript, HTML, CSS, Vite |
+| Frontend | Vue 3, JavaScript, Pinia, HTML, CSS, Tailwind CSS, Vite |
 | Backend | PHP, Symfony, API Platform, REST APIs, Doctrine ORM |
-| Database | SQL, MySQL |
-| Development tools | Docker, Git, GitHub |
-
-## 🚀 Featured Projects
-
-### EcoBazar — E-Commerce Platform
-
-An e-commerce project with independent customer storefront, backend API, and administration dashboard. It focuses on catalog management, customer accounts, shopping carts, orders, and administration.
-
-**Stack:** Vue 3, Symfony, PHP, API Platform, Doctrine ORM, MySQL, Docker.
-
-[Storefront](https://github.com/Mansurkhan03/ecobazar-app) · [Backend API](https://github.com/Mansurkhan03/ecobazar-api) · [Admin Dashboard](https://github.com/Mansurkhan03/ecobazar-admin)
-
-### CRM — Customer Relationship Management
-
-A full-stack CRM project organized into separate PHP backend and Vue frontend components.
-
-**Stack:** PHP, Vue.js.
-
-[View repository](https://github.com/Mansurkhan-03/CRM-project)
-
-### Library — Book Management Application
-
-A library application project with separate frontend and backend components.
-
-**Stack:** PHP, Vue.js.
-
-[View repository](https://github.com/Mansurkhan-03/Library) · [Book frontend](https://github.com/Mansurkhan-03/book-front)
-
-## 🌱 Currently Exploring
-
-- Maintainable full-stack application architecture
-- API design and database integration
-- Docker-based development and deployment
-
-## 🔗 Find My Work
-
-- [Main GitHub profile](https://github.com/Mansurkhan03)
-- [Additional GitHub repositories](https://github.com/Mansurkhan-03)
-
----
-
-Thanks for visiting my profile!
+| Databases | SQL, MySQL, MariaDB |
+| Development and testing | Docker Compose, Git, GitHub Actions, Playwright |
